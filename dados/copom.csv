@@ -1,17 +1,4 @@
 reuniao,reuniao_nome,data,cenario,prob,contratos_abertos
-2027-01-27,26 e 27 de janeiro de 2027,2026-10-29,"Aumento de 0,25%",6.5,364000
-2027-01-27,26 e 27 de janeiro de 2027,2026-10-29,"Aumento de 0,5%",13.99,363001
-2027-01-27,26 e 27 de janeiro de 2027,2026-10-29,"Aumento de 0,75%",7,362000
-2027-01-27,26 e 27 de janeiro de 2027,2026-10-29,Aumento de 1%,5.99,362000
-2027-01-27,26 e 27 de janeiro de 2027,2026-10-29,"Aumento de 1,25%",0,0
-2027-01-27,26 e 27 de janeiro de 2027,2026-10-29,"Aumento de 1,5%",0,0
-2027-01-27,26 e 27 de janeiro de 2027,2026-10-29,"Aumento de 1,75%",0,0
-2027-01-27,26 e 27 de janeiro de 2027,2026-10-29,Aumento de 2%,0,0
-2027-01-27,26 e 27 de janeiro de 2027,2026-10-29,Manutenção,44.5,440000
-2027-01-27,26 e 27 de janeiro de 2027,2026-10-29,"Queda de 0,25%",14.9,453400
-2027-01-27,26 e 27 de janeiro de 2027,2026-10-29,"Queda de 0,5%",1.06,562000
-2027-01-27,26 e 27 de janeiro de 2027,2026-10-29,"Queda de 0,75%",2,386001
-2027-01-27,26 e 27 de janeiro de 2027,2026-10-29,Queda de 1%,1,385000
 2027-01-27,26 e 27 de janeiro de 2027,2026-10-30,"Aumento de 0,25%",6.07,364000
 2027-01-27,26 e 27 de janeiro de 2027,2026-10-30,"Aumento de 0,5%",20,421501
 2027-01-27,26 e 27 de janeiro de 2027,2026-10-30,"Aumento de 0,75%",6.53,337000
@@ -376,6 +363,19 @@ reuniao,reuniao_nome,data,cenario,prob,contratos_abertos
 2027-01-27,26 e 27 de janeiro de 2027,2026-12-10,"Queda de 0,5%",1.11,547000
 2027-01-27,26 e 27 de janeiro de 2027,2026-12-10,"Queda de 0,75%",0,231001
 2027-01-27,26 e 27 de janeiro de 2027,2026-12-10,Queda de 1%,0,230000
+2027-01-27,26 e 27 de janeiro de 2027,2026-12-11,"Aumento de 0,25%",1.5,555095
+2027-01-27,26 e 27 de janeiro de 2027,2026-12-11,"Aumento de 0,5%",3.5,627002
+2027-01-27,26 e 27 de janeiro de 2027,2026-12-11,"Aumento de 0,75%",1.5,552000
+2027-01-27,26 e 27 de janeiro de 2027,2026-12-11,Aumento de 1%,1.5,552000
+2027-01-27,26 e 27 de janeiro de 2027,2026-12-11,"Aumento de 1,25%",0,20000
+2027-01-27,26 e 27 de janeiro de 2027,2026-12-11,"Aumento de 1,5%",0,20000
+2027-01-27,26 e 27 de janeiro de 2027,2026-12-11,"Aumento de 1,75%",0,20000
+2027-01-27,26 e 27 de janeiro de 2027,2026-12-11,Aumento de 2%,0,20000
+2027-01-27,26 e 27 de janeiro de 2027,2026-12-11,Manutenção,86.5,951541
+2027-01-27,26 e 27 de janeiro de 2027,2026-12-11,"Queda de 0,25%",5.5,928782
+2027-01-27,26 e 27 de janeiro de 2027,2026-12-11,"Queda de 0,5%",0,547000
+2027-01-27,26 e 27 de janeiro de 2027,2026-12-11,"Queda de 0,75%",0,231001
+2027-01-27,26 e 27 de janeiro de 2027,2026-12-11,Queda de 1%,0,230000
 2027-03-17,16 e 17 de março de 2027,2026-11-03,"Aumento de 0,25%",0,0
 2027-03-17,16 e 17 de março de 2027,2026-11-03,"Aumento de 0,5%",0,0
 2027-03-17,16 e 17 de março de 2027,2026-11-03,"Aumento de 0,75%",0,0
@@ -727,6 +727,19 @@ reuniao,reuniao_nome,data,cenario,prob,contratos_abertos
 2027-03-17,16 e 17 de março de 2027,2026-12-10,"Queda de 0,5%",6.42,62999
 2027-03-17,16 e 17 de março de 2027,2026-12-10,"Queda de 0,75%",0.74,0
 2027-03-17,16 e 17 de março de 2027,2026-12-10,Queda de 1%,0.74,0
+2027-03-17,16 e 17 de março de 2027,2026-12-11,"Aumento de 0,25%",2.64,0
+2027-03-17,16 e 17 de março de 2027,2026-12-11,"Aumento de 0,5%",2.64,0
+2027-03-17,16 e 17 de março de 2027,2026-12-11,"Aumento de 0,75%",0.68,0
+2027-03-17,16 e 17 de março de 2027,2026-12-11,Aumento de 1%,0.68,0
+2027-03-17,16 e 17 de março de 2027,2026-12-11,"Aumento de 1,25%",0.68,0
+2027-03-17,16 e 17 de março de 2027,2026-12-11,"Aumento de 1,5%",0.68,0
+2027-03-17,16 e 17 de março de 2027,2026-12-11,"Aumento de 1,75%",0.68,0
+2027-03-17,16 e 17 de março de 2027,2026-12-11,Aumento de 2%,0.68,0
+2027-03-17,16 e 17 de março de 2027,2026-12-11,Manutenção,67,329360
+2027-03-17,16 e 17 de março de 2027,2026-12-11,"Queda de 0,25%",13.06,292500
+2027-03-17,16 e 17 de março de 2027,2026-12-11,"Queda de 0,5%",5.94,62999
+2027-03-17,16 e 17 de março de 2027,2026-12-11,"Queda de 0,75%",0.68,0
+2027-03-17,16 e 17 de março de 2027,2026-12-11,Queda de 1%,0.68,0
 2027-04-28,27 e 28 de abril de 2027,2026-12-10,"Aumento de 0,25%",0,0
 2027-04-28,27 e 28 de abril de 2027,2026-12-10,"Aumento de 0,5%",75.58,0
 2027-04-28,27 e 28 de abril de 2027,2026-12-10,"Aumento de 0,75%",19.76,0
@@ -744,3 +757,20 @@ reuniao,reuniao_nome,data,cenario,prob,contratos_abertos
 2027-04-28,27 e 28 de abril de 2027,2026-12-10,"Queda de 1,5%",0,0
 2027-04-28,27 e 28 de abril de 2027,2026-12-10,"Queda de 1,75%",0,0
 2027-04-28,27 e 28 de abril de 2027,2026-12-10,Queda de 2%,0,0
+2027-04-28,27 e 28 de abril de 2027,2026-12-11,"Aumento de 0,25%",0,0
+2027-04-28,27 e 28 de abril de 2027,2026-12-11,"Aumento de 0,5%",75.61,0
+2027-04-28,27 e 28 de abril de 2027,2026-12-11,"Aumento de 0,75%",19.77,0
+2027-04-28,27 e 28 de abril de 2027,2026-12-11,Aumento de 1%,0,0
+2027-04-28,27 e 28 de abril de 2027,2026-12-11,"Aumento de 1,25%",0,0
+2027-04-28,27 e 28 de abril de 2027,2026-12-11,"Aumento de 1,5%",0,0
+2027-04-28,27 e 28 de abril de 2027,2026-12-11,"Aumento de 1,75%",0,0
+2027-04-28,27 e 28 de abril de 2027,2026-12-11,Aumento de 2%,0,0
+2027-04-28,27 e 28 de abril de 2027,2026-12-11,Manutenção,0,0
+2027-04-28,27 e 28 de abril de 2027,2026-12-11,"Queda de 0,25%",0,0
+2027-04-28,27 e 28 de abril de 2027,2026-12-11,"Queda de 0,5%",0,0
+2027-04-28,27 e 28 de abril de 2027,2026-12-11,"Queda de 0,75%",0,0
+2027-04-28,27 e 28 de abril de 2027,2026-12-11,Queda de 1%,0,0
+2027-04-28,27 e 28 de abril de 2027,2026-12-11,"Queda de 1,25%",0,0
+2027-04-28,27 e 28 de abril de 2027,2026-12-11,"Queda de 1,5%",0,0
+2027-04-28,27 e 28 de abril de 2027,2026-12-11,"Queda de 1,75%",0,0
+2027-04-28,27 e 28 de abril de 2027,2026-12-11,Queda de 2%,0,0
