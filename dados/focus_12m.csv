@@ -1,5 +1,4 @@
 indicador,data,mediana
-IGP-M,2024-12-20,4.9733
 IGP-M,2024-12-27,4.8326
 IGP-M,2025-01-03,4.8154
 IGP-M,2025-01-10,4.7564
@@ -99,7 +98,7 @@ IGP-M,2026-11-13,4.7974
 IGP-M,2026-11-27,4.9051
 IGP-M,2026-12-04,4.7066
 IGP-M,2026-12-11,4.8005
-IPCA,2024-12-20,4.8884
+IGP-M,2026-12-18,4.8642
 IPCA,2024-12-27,4.9446
 IPCA,2025-01-03,4.9558
 IPCA,2025-01-10,5.0108
@@ -199,7 +198,7 @@ IPCA,2026-11-13,5.1484
 IPCA,2026-11-27,5.4183
 IPCA,2026-12-04,5.5246
 IPCA,2026-12-11,5.5137
-IPCA Administrados,2024-12-20,4.0669
+IPCA,2026-12-18,5.5211
 IPCA Administrados,2024-12-27,4.2064
 IPCA Administrados,2025-01-03,4.3253
 IPCA Administrados,2025-01-10,4.4816
@@ -299,7 +298,7 @@ IPCA Administrados,2026-11-13,4.9274
 IPCA Administrados,2026-11-27,5.2291
 IPCA Administrados,2026-12-04,5.2139
 IPCA Administrados,2026-12-11,5.131
-IPCA Alimentação no domicílio,2024-12-20,6.7461
+IPCA Administrados,2026-12-18,5.3784
 IPCA Alimentação no domicílio,2024-12-27,6.5788
 IPCA Alimentação no domicílio,2025-01-03,6.4799
 IPCA Alimentação no domicílio,2025-01-10,6.2931
@@ -399,7 +398,7 @@ IPCA Alimentação no domicílio,2026-11-13,7.3734
 IPCA Alimentação no domicílio,2026-11-27,7.8571
 IPCA Alimentação no domicílio,2026-12-04,7.6934
 IPCA Alimentação no domicílio,2026-12-11,7.4247
-IPCA Bens industrializados,2024-12-20,3.6202
+IPCA Alimentação no domicílio,2026-12-18,7.2843
 IPCA Bens industrializados,2024-12-27,3.5908
 IPCA Bens industrializados,2025-01-03,3.6052
 IPCA Bens industrializados,2025-01-10,3.5987
@@ -499,7 +498,7 @@ IPCA Bens industrializados,2026-11-13,2.9066
 IPCA Bens industrializados,2026-11-27,3.0947
 IPCA Bens industrializados,2026-12-04,3.1029
 IPCA Bens industrializados,2026-12-11,3.1295
-IPCA Livres,2024-12-20,5.2102
+IPCA Bens industrializados,2026-12-18,3.1139
 IPCA Livres,2024-12-27,5.178
 IPCA Livres,2025-01-03,5.1577
 IPCA Livres,2025-01-10,5.1381
@@ -599,7 +598,7 @@ IPCA Livres,2026-11-13,5.2142
 IPCA Livres,2026-11-27,5.4125
 IPCA Livres,2026-12-04,5.5302
 IPCA Livres,2026-12-11,5.4811
-IPCA Serviços,2024-12-20,5.5889
+IPCA Livres,2026-12-18,5.4613
 IPCA Serviços,2024-12-27,5.5683
 IPCA Serviços,2025-01-03,5.581
 IPCA Serviços,2025-01-10,5.5257
@@ -699,3 +698,4 @@ IPCA Serviços,2026-11-13,5.614
 IPCA Serviços,2026-11-27,5.8892
 IPCA Serviços,2026-12-04,5.9036
 IPCA Serviços,2026-12-11,5.9201
+IPCA Serviços,2026-12-18,5.926
